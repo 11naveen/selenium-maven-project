@@ -1,0 +1,60 @@
+# Maven build output
+target/
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
+
+# Eclipse IDE files
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+out/
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# TestNG output
+test-output/
+surefire-reports/
+*.xml
+
+# Browser drivers
+drivers/
+chromedriver.exe
+geckodriver.exe
+msedgedriver.exe
+
+# Environment and config files
+.env
+*.properties
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Git conflict backups
+*.orig
+
+# Coverage reports
+coverage/
+jacoco.exec
+
+# Dependency folders (if any)
+node_modules/
+
+# System-specific
+ehthumbs.db
+desktop.ini
